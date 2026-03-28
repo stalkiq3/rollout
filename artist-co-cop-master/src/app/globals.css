@@ -1,0 +1,101 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brighter Light theme (remains for light mode option) */
+    --background: 0 0% 98%; 
+    --foreground: 240 10% 10%; 
+    --muted: 220 30% 94%; 
+    --muted-foreground: 220 20% 45%; 
+    --popover: 0 0% 100%; 
+    --popover-foreground: 240 10% 10%;
+    --card: 0 0% 100%; 
+    --card-foreground: 240 10% 10%;
+    --border: 220 20% 88%; 
+    --input: 220 20% 92%; 
+    --primary: 190 70% 50%; 
+    --primary-foreground: 0 0% 100%; 
+    --secondary: 210 60% 90%; 
+    --secondary-foreground: 210 40% 20%; 
+    --accent: 330 80% 60%; 
+    --accent-foreground: 0 0% 100%; 
+    --destructive: 0 70% 55%; 
+    --destructive-foreground: 0 0% 98%;
+    --ring: 190 70% 55%; 
+    --radius: 0.3rem;
+
+    --chart-1: 190 70% 50%;
+    --chart-2: 330 80% 60%;
+    --chart-3: 45 90% 55%; 
+    --chart-4: 250 70% 65%; 
+    --chart-5: 120 50% 60%; 
+  }
+
+  .dark {
+    /* Discord-inspired Sleek Dark Theme */
+    --background: 220 7% 12%; /* Very dark gray, slightly blueish (e.g., #1e1f22) */
+    --foreground: 0 0% 87%; /* Light gray text (e.g., #dcddde) */
+
+    --muted: 220 7% 16%; /* Darker gray (e.g., #292b2f) */
+    --muted-foreground: 0 0% 55%; /* Medium gray (e.g., #8e9297) */
+
+    --popover: 220 7% 10%; /* Even darker for dropdowns (e.g., #18191c) */
+    --popover-foreground: 0 0% 87%;
+
+    --card: 220 7% 18%; /* Main content area/panel background (e.g., #2f3136) */
+    --card-foreground: 0 0% 87%;
+
+    --border: 220 6% 15%; /* Subtle dark border (e.g., slightly lighter than #202225) */
+    --input: 220 7% 25%; /* Input field background (e.g., #40444b) */
+
+    --primary: 235 86% 67%; /* Discord Blurple (#5865F2) */
+    --primary-foreground: 0 0% 98%; /* White */
+
+    --secondary: 220 7% 22%; /* For secondary buttons or elements (e.g., #36393f) */
+    --secondary-foreground: 0 0% 87%;
+
+    --accent: 235 86% 67%;  /* Using Blurple as accent */
+    --accent-foreground: 0 0% 98%; /* White */
+
+    --destructive: 0 70% 55%; /* Bright Red */
+    --destructive-foreground: 0 0% 98%;
+
+    --ring: 235 86% 70%; /* Slightly lighter blurple for focus rings */
+    
+    --chart-1: 235 86% 67%; /* Blurple */
+    --chart-2: 170 70% 50%; /* Teal/Cyan */
+    --chart-3: 300 70% 65%; /* Vibrant Magenta */
+    --chart-4: 60 80% 55%; /* Bright Yellow */
+    --chart-5: 0 0% 50%; /* Mid Gray */
+
+    /* Specific styles for the sleek dark theme */
+    --top-bar-bg: 220 6% 8%; /* Very dark, almost black title bar */
+    --top-bar-border: 220 6% 12%; /* Subtle dark border for top bar */
+    
+    --nav-block-bg: 220 7% 22%; /* Button background (e.g., #36393f) */
+    --nav-block-text: 0 0% 87%; /* Light text on buttons */
+    --nav-block-border: 220 7% 28%; /* Border for nav buttons (slightly lighter than bg for definition) */
+    --nav-block-shadow: hsla(0, 0%, 0%, 0.2); /* Softer, more subtle shadow or remove for flat */
+    
+    --left-panel-bg: 220 7% 16%; /* Panel background (e.g., #2f3136) */
+    
+    --widget-bg: 220 7% 20%; 
+    --widget-border: 220 7% 15%;
+    
+    --floor-bg: 220 6% 6%; /* Very dark footer */
+    --floor-dot-color: 0 0% 20%; /* Darker dots */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
